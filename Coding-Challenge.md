@@ -1,4 +1,3 @@
-# Coding Challenge:
 The National Center for Biotechnology Information (NCBI) manages a database recognized as
 the authority of all known molecular DNA sequences. As of now, this important NCBI data is
 only accessible via downloadable files, so let’s create a state of the art UI to visualize the DNA
